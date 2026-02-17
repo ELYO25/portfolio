@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio - Développeur Angular / Spring Boot / Mobile (Flutter, React Native) - PostgreSQL / SQLite" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Elyo | Développeur Angular • Spring • Mobile</title>
+
+  <!-- Open Graph (optionnel) -->
+  <meta property="og:title" content="Elyo | Développeur Angular • Spring • Mobile" />
+  <meta property="og:description" content="Angular, Spring Framework, Flutter, React, PostgreSQL, SQLite — projets: distributeur, FarmWise, budget tracking..." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Police pro -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Retour au début">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Elyo</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#experience">Expérience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn ghost" id="themeToggle" type="button" aria-label="Basculer thème">
+          <span class="icon" aria-hidden="true">◐</span>
+          <span class="hide-sm">Thème</span>
+        </button>
+        <a class="btn primary" href="#contact">Me contacter</a>
+
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#about" class="m-link">À propos</a>
+      <a href="#skills" class="m-link">Compétences</a>
+      <a href="#projects" class="m-link">Projets</a>
+      <a href="#experience" class="m-link">Expérience</a>
+      <a href="#contact" class="m-link">Contact</a>
+      <div class="mobile-cta">
+        <button class="btn ghost w-full" id="themeToggleMobile" type="button">
+          ◐ Basculer thème
+        </button>
+        <a class="btn primary w-full" href="#contact">Me contacter</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="pill reveal">
+            <span class="pill-dot"></span>
+            Développeur Full-Stack • Angular / Spring • Mobile (Flutter, React Native)
+          </div>
+
+          <h1 class="reveal">
+            Je construis des produits <span class="grad">robustes</span> :
+            <br class="hide-sm" />
+            web, backend, mobile — orientés <span class="grad">impact</span>.
+          </h1>
+
+          <p class="hero-sub reveal">
+            Stack : Angular, Spring Framework (Spring Boot), React, Flutter, React Native,
+            PostgreSQL, SQLite. J’aime livrer des interfaces nettes, des APIs propres, et des
+            fonctionnalités utiles — pas du bruit.
+          </p>
+
+          <div class="hero-typing reveal" aria-live="polite">
+            <span class="muted">Actuellement :</span>
+            <span id="typing" class="typing"></span>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-cta reveal">
+            <a class="btn primary" href="#projects">Voir mes projets</a>
+            <a class="btn ghost" href="#contact">Travaillons ensemble</a>
+          </div>
+
+          <div class="hero-metrics reveal">
+            <div class="metric">
+              <div class="metric-value">2+ ans</div>
+              <div class="metric-label">Angular • Spring • PostgreSQL</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">Mobile</div>
+              <div class="metric-label">Flutter • React Native • SQLite</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">Projets</div>
+              <div class="metric-label">Gestion, tracking, farm-tech</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="card hero-card">
+            <div class="card-header">
+              <div class="avatar" aria-hidden="true">E</div>
+              <div>
+                <div class="card-title">Elyo — Développeur</div>
+                <div class="card-sub">Angular • Spring • Mobile</div>
+              </div>
+              <span class="status">
+                <span class="status-dot"></span>
+                Disponible
+              </span>
+            </div>
+
+            <div class="card-body">
+              <div class="mini-grid">
+                <div class="mini">
+                  <div class="mini-k">Focus</div>
+                  <div class="mini-v">Architecture • Qualité • Livraison</div>
+                </div>
+                <div class="mini">
+                  <div class="mini-k">Back</div>
+                  <div class="mini-v">Spring Boot • REST • Sécurité</div>
+                </div>
+                <div class="mini">
+                  <div class="mini-k">Front</div>
+                  <div class="mini-v">Angular • UI propre • Perf</div>
+                </div>
+                <div class="mini">
+                  <div class="mini-k">Data</div>
+                  <div class="mini-v">PostgreSQL • SQLite • Modélisation</div>
+                </div>
+              </div>
+
+              <div class="chips">
+                <span class="chip">RBAC</span>
+                <span class="chip">JWT</span>
+                <span class="chip">Docker</span>
+                <span class="chip">Offline-first</span>
+                <span class="chip">Clean code</span>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <a class="link" href="#contact">→ Contact</a>
+              <a class="link" href="#projects">→ Projets</a>
+              <a class="link" href="#skills">→ Compétences</a>
+            </div>
+          </div>
+
+          <div class="floating-badges" aria-hidden="true">
+            <div class="badge">Angular</div>
+            <div class="badge">Spring</div>
+            <div class="badge">Flutter</div>
+            <div class="badge">PostgreSQL</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="mouse"></span>
+        <span class="muted">Scroll</span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>À propos</h2>
+          <p class="muted">
+            Profil orienté delivery : je transforme une idée en produit utilisable, maintenable, et déployable.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Ma façon de travailler</h3>
+            <p>
+              Je vise la clarté : code lisible, responsabilités nettes, API cohérentes.
+              J’avance avec une logique “produit” : valeur d’abord, puis optimisation.
+            </p>
+            <ul class="bullets">
+              <li><strong>Pragmatique</strong> : solutions simples, testables, efficaces.</li>
+              <li><strong>Structuré</strong> : architecture propre, conventions, composants réutilisables.</li>
+              <li><strong>Exigeant</strong> : qualité UI/UX et stabilité backend.</li>
+            </ul>
+          </div>
+
+          <div class="about-card reveal">
+            <h3>Personnalité (formulation pro)</h3>
+            <p class="muted">Quelques mots qui me décrivent :</p>
+            <div class="traits">
+              <span class="trait">Curieux méthodique</span>
+              <span class="trait">Orienté impact</span>
+              <span class="trait">Calme sous pression</span>
+              <span class="trait">Exécution rapide</span>
+              <span class="trait">Esprit d’optimisation</span>
+              <span class="trait">Fiable et constant</span>
+              <span class="trait">Communication claire</span>
+              <span class="trait">Sens du produit</span>
+            </div>
+            <p class="note">
+              Traduction simple : je préfère livrer une solution solide plutôt que “une démo fragile”.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Compétences</h2>
+          <p class="muted">Stack principale, plus ce que j’utilise pour livrer proprement.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Front-End</h3>
+            <div class="skill-tags">
+              <span>Angular</span>
+              <span>TypeScript</span>
+              <span>SCSS</span>
+              <span>HTML</span>
+              <span>React</span>
+              <span>UI/UX</span>
+            </div>
+            <p class="muted">
+              Composants propres, routing, formulaires, intégration API, performance et accessibilité.
+            </p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Back-End</h3>
+            <div class="skill-tags">
+              <span>Spring Framework</span>
+              <span>Spring Boot</span>
+              <span>REST API</span>
+              <span>JWT</span>
+              <span>RBAC</span>
+              <span>Validation</span>
+            </div>
+            <p class="muted">
+              APIs robustes, sécurité, architecture claire (services, DTO), logs, intégration DB.
+            </p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Mobile</h3>
+            <div class="skill-tags">
+              <span>Flutter</span>
+              <span>React Native</span>
+              <span>Offline-first</span>
+              <span>SQLite</span>
+            </div>
+            <p class="muted">
+              Expériences fluides, synchronisation quand nécessaire, stockage local fiable.
+            </p>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Data & DevOps</h3>
+            <div class="skill-tags">
+              <span>PostgreSQL</span>
+              <span>SQLite</span>
+              <span>Docker</span>
+              <span>Git</span>
+              <span>CI/CD</span>
+            </div>
+            <p class="muted">
+              Modélisation, requêtes, migrations, conteneurs, déploiement continu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Projets</h2>
+          <p class="muted">Une sélection de projets personnels déjà réalisés (ou en évolution).</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-title">
+                <h3>Application Web — Gestion de Distributeur</h3>
+                <p class="muted">Gestion produits, ventes, catégories, états, exports.</p>
+              </div>
+              <span class="project-badge">Web</span>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Angular</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">RBAC</span>
+            </div>
+            <ul class="project-list">
+              <li>CRUD complet, reporting, exports professionnels.</li>
+              <li>Gestion des rôles/droits (lecture seule, CRUD, export).</li>
+              <li>Architecture backend claire + validations.</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn ghost" href="#" aria-disabled="true" onclick="return false;">Code privé</a>
+              <a class="btn primary" href="#contact">Demander une démo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-title">
+                <h3>FarmWise — Gestion de Ferme Intelligente</h3>
+                <p class="muted">Suivi troupeau, alimentation, santé, indicateurs, offline.</p>
+              </div>
+              <span class="project-badge">Mobile</span>
+            </div>
+            <div class="project-meta">
+              <span class="tag">React Native</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Offline-first</span>
+            </div>
+            <ul class="project-list">
+              <li>Fiches animaux, suivi événements, historique, alertes.</li>
+              <li>Stockage local SQLite et UX terrain (rapide, simple).</li>
+              <li>Base prête pour analytics / prédiction.</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn ghost" href="#" aria-disabled="true" onclick="return false;">Capture à ajouter</a>
+              <a class="btn primary" href="#contact">Discuter du produit</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-title">
+                <h3>Budget Tracking — Application Mobile</h3>
+                <p class="muted">Entrées/sorties, catégories, objectifs, statistiques.</p>
+              </div>
+              <span class="project-badge">Mobile</span>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Flutter</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Charts</span>
+            </div>
+            <ul class="project-list">
+              <li>Suivi budget simple, rapide, et exploitable.</li>
+              <li>Graphiques et rapports (mensuel / catégorie).</li>
+              <li>Approche offline solide.</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn ghost" href="#" aria-disabled="true" onclick="return false;">En cours de polish</a>
+              <a class="btn primary" href="#contact">Voir la roadmap</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-title">
+                <h3>Architecture API — Template Pro</h3>
+                <p class="muted">Base Spring Boot : sécurité, logs, DTO, erreurs, tests.</p>
+              </div>
+              <span class="project-badge">Backend</span>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Logs</span>
+              <span class="tag">Validation</span>
+            </div>
+            <ul class="project-list">
+              <li>Structure réutilisable (services, exceptions, responses).</li>
+              <li>Traçabilité (audit), patterns propres, base “enterprise”.</li>
+              <li>Prêt pour microservices ou monolithe modulaire.</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn ghost" href="#" aria-disabled="true" onclick="return false;">Repo à publier</a>
+              <a class="btn primary" href="#contact">Accès sur demande</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-note reveal">
+          <div class="note-box">
+            <strong>Conseil portfolio :</strong> ajoute 2 captures d’écran par projet (même simples).
+            Ça double la crédibilité.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Expérience</h2>
+          <p class="muted">Synthèse orientée compétences et impact.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>Développeur Full-Stack — Angular / Spring / PostgreSQL</h3>
+                <span class="timeline-pill">2 ans</span>
+              </div>
+              <p class="muted">
+                Conception et réalisation d’applications de gestion : UI Angular, APIs Spring Boot,
+                modélisation PostgreSQL, sécurité (JWT/RBAC), logs et exports.
+              </p>
+              <ul class="bullets">
+                <li>Développement de modules métier (CRUD, reporting, exports).</li>
+                <li>Conception DB (tables, contraintes, cohérence, performance).</li>
+                <li>Qualité : conventions, refactoring, stabilité.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>Développement Mobile — Flutter / React Native / SQLite</h3>
+                <span class="timeline-pill">Projet-driven</span>
+              </div>
+              <p class="muted">
+                Applications offline-first : collecte terrain, suivi, dashboards simples, stockage local.
+              </p>
+              <ul class="bullets">
+                <li>UX mobile efficace, écrans rapides, data locale stable.</li>
+                <li>Approche évolutive : sync et analytics selon besoin.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>Culture technique</h3>
+                <span class="timeline-pill">Continu</span>
+              </div>
+              <p class="muted">
+                Habitudes pro : Git, découpage en modules, lecture doc, déploiement, amélioration continue.
+              </p>
+              <div class="chips">
+                <span class="chip">GitHub</span>
+                <span class="chip">CI/CD</span>
+                <span class="chip">Docker</span>
+                <span class="chip">Tests</span>
+                <span class="chip">Observabilité</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-band reveal">
+          <div>
+            <h3>Besoin d’un développeur fiable ?</h3>
+            <p class="muted">Je peux intégrer un projet existant ou construire un produit de A à Z.</p>
+          </div>
+          <a class="btn primary" href="#contact">Contact rapide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Contact</h2>
+          <p class="muted">
+            Donne-moi le contexte (besoin + délai + stack) et je réponds avec une proposition claire.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Coordonnées</h3>
+            <div class="contact-lines">
+              <div class="contact-line">
+                <span class="k">Email</span>
+                <span class="v">
+                  <a href="mailto:elyo.dev@email.com">elyo.dev@email.com</a>
+                  <span class="hint">(remplace par ton vrai email)</span>
+                </span>
+              </div>
+              <div class="contact-line">
+                <span class="k">GitHub</span>
+                <span class="v"><a href="#" onclick="return false;">github.com/elyo</a> <span class="hint">(à remplacer)</span></span>
+              </div>
+              <div class="contact-line">
+                <span class="k">LinkedIn</span>
+                <span class="v"><a href="#" onclick="return false;">linkedin.com/in/elyo</a> <span class="hint">(à remplacer)</span></span>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Message rapide</h3>
+            <p class="muted">
+              Le formulaire ci-dessous ouvre ton client mail (simple, fiable, sans backend).
+            </p>
+          </div>
+
+          <form class="form-card reveal" id="contactForm">
+            <div class="row">
+              <label>
+                Nom
+                <input type="text" name="name" placeholder="Ton nom" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="ton@email.com" required />
+              </label>
+            </div>
+
+            <label>
+              Sujet
+              <input type="text" name="subject" placeholder="Ex: Développement d'une app Angular + Spring" required />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="6" placeholder="Décris ton besoin, ton délai, et le contexte." required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Envoyer</button>
+              <button type="button" class="btn ghost" id="copyEmail">Copier l’email</button>
+            </div>
+
+            <p class="muted tiny">
+              Aucun tracking, aucune donnée stockée : c’est du statique propre.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="foot-left">
+        <span class="brand-mini"><span class="brand-dot"></span> Elyo</span>
+        <span class="muted">© <span id="year"></span> — Portfolio</span>
+      </div>
+      <div class="foot-right">
+        <a href="#top" class="link">Haut</a>
+        <a href="#projects" class="link">Projets</a>
+        <a href="#contact" class="link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" type="button" aria-label="Retour en haut">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
