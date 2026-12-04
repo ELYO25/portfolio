@@ -46,6 +46,15 @@
   });
   $$(".m-link").forEach((a) => a.addEventListener("click", closeMenu));
 
+  // Scroll progress bar
+  const bar = $(".scroll-progress");
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  };
+  addEventListener("scroll", updateProgress, { passive: true });
+  updateProgress();
+
   // Scroll reveal
   const revealEls = $$(".reveal");
   const io = new IntersectionObserver(
